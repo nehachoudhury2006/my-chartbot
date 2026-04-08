@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+fine_tuned_model/
+fine_tuned_model_epoch1/
+fine_tuned_topic_model/
+model.safetensors

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topic Chatbot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="eyebrow">Local Model UI</div>
+      <h1>Topic Chatbot</h1>
+      <p class="lead">Talk to your trained model with topic-aware responses. Pick the right topic first, then ask your question naturally.</p>
+      <div class="topic-list" id="topicList">
+        <button class="topic-btn active" data-topic="General">General</button>
+        <button class="topic-btn" data-topic="Student">Student</button>
+        <button class="topic-btn" data-topic="Entrepreneurship">Entrepreneurship</button>
+        <button class="topic-btn" data-topic="Beauty">Beauty</button>
+        <button class="topic-btn" data-topic="Bhagavad Gita">Bhagavad Gita</button>
+      </div>
+      <p class="note">
+        Best results come from selecting the matching topic. Broad prompts return summaries, while exact dataset-like questions return sharper answers.
+      </p>
+    </aside>
+    <section class="chat-shell">
+      <div class="topbar">
+        <div>
+          <h2 id="topicTitle">General</h2>
+          <div class="status">Running locally on your machine</div>
+        </div>
+      </div>
+      <div class="messages" id="messages">
+        <div class="bubble bot">Hello. Choose a topic and ask your first question.</div>
+      </div>
+      <div class="composer">
+        <form id="chatForm">
+          <textarea id="prompt" placeholder="Ask something here..."></textarea>
+          <button class="send" id="sendBtn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
